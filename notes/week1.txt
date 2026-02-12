@@ -1,0 +1,8 @@
+Write a short paragraph describing what you learned in Week 1
+
+Just like any good learning institution, the program began by taking me through the fundamentals, taking me back to me primary school days. 
+I really appreciate how we not rushed straight into complex topics but instead focused on building a strong foundation. And as expected we started by learning what a
+computer is, which is a system that takes raw data, processes it, stores, and produces feedback. which has two distinct parts which is the hardware and the software, the
+operating systems which is the main core. The internet being the global network of communication connecting computers, IP addresses, DNS, hosting, the front and backend.
+we looked at VS code which is an IDE(intergrated development envirounment), GitHub being a platform where developers store, manage, and share code online.
+also looking at commandline which is a text based interface where i can interact with my computer by typing commands instead of clicking with a mouse.
